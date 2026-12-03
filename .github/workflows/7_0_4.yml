@@ -1,8 +1,8 @@
-name: Tests 7.0.3
+name: Tests 7.0.4
 
 env:
   PLUGIN_NAME: redmine_multiprojects_issue
-  REDMINE_VERSION: 7.0.3
+  REDMINE_VERSION: 7.0.4
   RAILS_ENV: test
 
 on:
@@ -25,7 +25,7 @@ jobs:
 
     services:
       postgres:
-        image: postgres:13
+        image: postgres:18
         env:
           POSTGRES_DB: redmine
           POSTGRES_USER: postgres
